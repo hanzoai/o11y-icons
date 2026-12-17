@@ -11,7 +11,7 @@ jobs:
   # The generated components are committed, so they can drift from the SVGs they
   # came from. Regenerating and diffing is the only thing that catches it.
   svgr:
-    runs-on: [hanzo-build-linux-amd64]
+    runs-on: [linux-amd64]
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
@@ -38,7 +38,7 @@ jobs:
   # Building the stories compiles every icon against the library's public
   # exports, which is the closest thing this package has to an integration test.
   storybook:
-    runs-on: [hanzo-build-linux-amd64]
+    runs-on: [linux-amd64]
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
